@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- ZeroFour by HTML5 UP (html5up.net/license) -->
+<html lang="zh-Hant">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>呂文謙｜個人履歷</title>
+	<link rel="stylesheet" href="assets/css/main.css" />
+	<style>
+		.resume section { scroll-margin-top: 1rem; }
+		.resume article + article { border-top: 1px solid #d4d9dd; padding-top: 1.5rem; }
+		.resume article p { margin-bottom: 1rem; }
+		.resume ul { list-style: disc; padding-inline-start: 1.5rem; }
+		.resume li { margin-bottom: .35rem; }
+		.resume time, .resume .dates { font-weight: 600; }
+		#header-wrapper { background-image: url("assets/css/images/bg01.png"), url("images/zerofour-city.jpg"); }
+		#banner .resume-name { color: #fff; font-size: clamp(2rem, 6vw, 3.5rem); }
+		.resume-intro { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1.25rem; }
+		.resume-portrait { display: block; width: 210px; max-width: 100%; height: auto; border-radius: .5rem; }
+		@media (min-width: 981px) {
+			.resume-portrait { transform: translate(-100px, -100px); }
+		}
+		#footer a { overflow-wrap: anywhere; }
+	</style>
+</head>
+<body class="homepage">
+	<div id="page-wrapper">
+		<div id="header-wrapper">
+			<div class="container">
+				<header id="header">
+					<div class="inner">
+						<h1><a href="index.html" id="logo">呂文謙</a></h1>
+						<nav id="nav" aria-label="履歷導覽">
+							<ul>
+								<li><a href="#experience">工作經歷</a></li>
+								<li><a href="#skills">專長與學歷</a></li>
+								<li><a href="#contact">聯絡方式</a></li>
+							</ul>
+						</nav>
+					</div>
+				</header>
+				<div id="banner">
+					<div class="resume-intro">
+						<img class="resume-portrait" src="images/resume-portrait.png" alt="呂文謙的照片" width="105" height="140" />
+						<div>
+							<h2 class="resume-name"><strong>呂文謙</strong></h2>
+							<p>Jason Lui｜韌體研發・產品管理・技術業務</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<main id="main-wrapper" class="resume">
+			<div class="wrapper style1">
+				<div class="inner container">
+					<section aria-labelledby="profile-title">
+						<h2 id="profile-title">個人簡介</h2>
+						<p>居住於新北市新店區，具 20 至 21 年工作經歷，曾任資深工程師與 PM／Sales 主管。擅長韌體開發、跨部門溝通、市場開發與工程問題排查，期望往產品管理、工程管理或業務發展。</p>
+					</section>
+				</div>
+			</div>
+			<div class="wrapper style2">
+				<div class="inner container">
+					<div class="row">
+						<section id="experience" class="col-8 col-12-medium">
+							<h2>工作經歷</h2>
+							<article>
+								<h3>友通資訊股份有限公司｜資深工程師</h3>
+								<p class="dates">2022/09 至 2026/06</p>
+								<ul>
+									<li>歐洲客戶：驗證 ITE IT5121 EC 功能，並參與 Windows on ARM 的 EC 開發及全功能測試，涵蓋開機時序、System WDT 與雙通道 RS485 RTS 控制。</li>
+									<li>Qista 醫療平板：維護 STM32L452／STM32L051 韌體，修正充電錯誤顯示並排查缺陷。</li>
+									<li>UP300 充電板：使用 STM32L051 開發新專案，於 2023 年完成第一階段成品。</li>
+									<li>RB970：實作電源時序並新增 EC RAM 功能。</li>
+									<li>BCM81381 100G PHY：將 Ubuntu 程式移植至 Artery AT32F415 MCU，整合 MDIO 介面。</li>
+									<li>QCS6490：撰寫 Yocto Shell 測試工具並執行全功能驗證。</li>
+									<li>日本客戶：排查 ST MCU 間歇或長時間顯示 0 V 的問題。</li>
+								</ul>
+							</article>
+							<article>
+								<h3>義隆電子股份有限公司｜PM／Sales 副理主管</h3>
+								<p class="dates">2011/05 至 2017/05</p>
+								<p>負責觸控 IC 產品線的客戶開發、接單、出貨及工程進度管理，年出貨量約 1,500 萬至 1,800 萬顆。客戶與合作對象涵蓋 HTC、Garmin、MSI 和面板廠。</p>
+							</article>
+							<article>
+								<h3>世平興業科技股份有限公司｜專案專員</h3>
+								<p class="dates">2010/05 至 2011/05</p>
+								<p>負責 Elan 智慧遙控器、智慧鍵盤、壓力及電容感測器產品線，以及 Rockchip 平板解決方案。</p>
+							</article>
+							<article>
+								<h3>瑞昱半導體｜資深工程師</h3>
+								<p class="dates">2006/11 至 2009/06</p>
+								<p>參與 PHILIPS 顯示器專案，維護顯示器標準程式，並以 BCB 獨立開發約 45,000 行的 OSD 整合工具，涵蓋字型管理、多語設定、畫面參數與模擬、記憶體配置及輸出格式。</p>
+							</article>
+							<article>
+								<h3>瑜得科技｜專案經理</h3>
+								<p class="dates">2005/08 至 2006/02</p>
+								<p>協助處理 LCOS 背投電視的顯示面板與 Scalar 控制晶片相關技術問題。</p>
+							</article>
+							<article>
+								<h3>美商茂瑞光電｜高級工程師</h3>
+								<p class="dates">2003/11 至 2005/07</p>
+								<p>開發 LCD TV 工具、維護標準程式，並參與瑜得科技的 LCOS 專案。</p>
+							</article>
+							<article>
+								<h3>家庭餐飲事業</h3>
+								<p class="dates">2017 至 2021/09</p>
+								<p>與家人共同經營餐廳，因疫情結束營業。</p>
+							</article>
+						</section>
+						<div class="col-4 col-12-medium">
+							<section id="skills">
+								<h2>專長與工具</h2>
+								<ul>
+									<li>韌體與嵌入式系統：C、C++、Assembly、Keil C、MCU、EC、ARM、RTOS。</li>
+									<li>系統開發：Android、Ubuntu、Yocto、Linux Driver、HAL、Shell、Makefile。</li>
+									<li>電子與顯示：電子電路設計、LCD TV、LCOS、顯示器與 OSD 工具開發。</li>
+									<li>自學 AI 與網頁技術：本地端 Qwen 模型、YOLO、ComfyUI、n8n、React、TypeScript、Three.js。</li>
+								</ul>
+							</section>
+							<section>
+								<h2>學歷</h2>
+								<ul>
+									<li>中華技術學院｜電子所（通訊）碩士，2004/09 至 2007/05</li>
+									<li>雲林工專｜光電科二專，1995/06 至 1997/06</li>
+									<li>內湖高工｜電子科，1992/06 至 1995/06</li>
+								</ul>
+								<p>碩士論文為「以 MATLAB 為平台之液晶螢幕飽和研究」。二專專題為 PIC 整合發展系統。</p>
+							</section>
+							<section>
+								<h2>證照與語言</h2>
+								<ul>
+									<li>丙級數位電子技術士</li>
+									<li>英文聽、說、讀、寫中等；台語中等</li>
+								</ul>
+							</section>
+							<section>
+								<h2>求職條件</h2>
+								<ul>
+									<li>希望職務：研發工程師、研發專案經理或產品經理。</li>
+									<li>全職日班，待遇面議，錄取後兩週可到職。</li>
+									<li>希望地點：新北市、台北市、桃園市、新竹縣市。</li>
+								</ul>
+							</section>
+						</div>
+					</div>
+				</div>
+			</div>
+		</main>
+
+		<div id="footer-wrapper">
+			<footer id="footer" class="container">
+				<section id="contact">
+					<h2>聯絡方式</h2>
+					<ul>
+						<li>電子郵件：<a href="mailto:jasonlu35@yahoo.com.tw">jasonlu35@yahoo.com.tw</a></li>
+						<li>手機：<a href="tel:+886925356946">0925-356-946</a></li>
+					</ul>
+				</section>
+				<div id="copyright">版型設計 <a href="https://html5up.net/">HTML5 UP</a> · 示範背景 <a href="https://html5up.net/uploads/demos/zerofour/">ZeroFour</a> / <a href="https://unsplash.com/">Unsplash</a></div>
+			</footer>
+		</div>
+	</div>
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.dropotron.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+</body>
+</html>
